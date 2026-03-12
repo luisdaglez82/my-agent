@@ -1,0 +1,13 @@
+{
+  "name": "my-agent",
+  "version": "1.0.0",
+  "description": "AI agent with state persistence using Anthropic SDK",
+  "type": "module",
+  "main": "src/agent.js",
+  "scripts": {
+    "start": "node src/agent.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
