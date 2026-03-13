@@ -15,8 +15,6 @@ cd claude-agent
 # 4. Install dependencies
 npm install
 
-# 5. Set your API key (replace with your actual key)
-echo "ANTHROPIC_API_KEY=your_key_here" > .env
 
 # 6. Start with PM2
 pm2 start ecosystem.config.cjs
